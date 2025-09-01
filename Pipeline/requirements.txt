@@ -1,0 +1,321 @@
+# ML-IDS Pipeline Requirements
+# Core machine learning and data processing
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+joblib>=1.1.0
+
+# Kafka streaming
+kafka-python>=2.0.2
+
+# System monitoring and utilities
+psutil>=5.8.0
+
+# Configuration management
+PyYAML>=6.0
+configparser>=5.2.0
+
+# Database
+sqlite3  # Built-in with Python
+
+# Networking and packet processing
+scapy>=2.4.5
+networkx>=2.6
+
+# Performance and optimization
+cython>=0.29.0
+numba>=0.56.0
+
+# Logging and monitoring
+coloredlogs>=15.0
+rich>=12.0.0
+
+# Web and API (for monitoring dashboard)
+flask>=2.0.0
+requests>=2.25.0
+streamlit>=1.28.0
+
+# Data visualization (optional)
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.0.0
+streamlit-plotly-events>=0.0.6
+
+# Testing and development
+pytest>=6.2.0
+pytest-cov>=3.0.0
+black>=22.0.0
+flake8>=4.0.0
+
+# Security and encryption
+cryptography>=3.4.0
+
+# Email notifications
+smtplib  # Built-in with Python
+email-validator>=1.1.0
+
+# JSON and data serialization
+orjson>=3.6.0
+
+# Threading and async
+threading  # Built-in with Python
+queue  # Built-in with Python
+asyncio  # Built-in with Python
+
+# File and path handling
+pathlib  # Built-in with Python
+shutil  # Built-in with Python
+
+# Date and time
+datetime  # Built-in with Python
+time  # Built-in with Python
+
+# System and OS
+os  # Built-in with Python
+sys  # Built-in with Python
+platform  # Built-in with Python
+subprocess  # Built-in with Python
+signal  # Built-in with Python
+
+# Data structures
+dataclasses  # Built-in with Python 3.7+
+typing  # Built-in with Python
+collections  # Built-in with Python
+
+# Math and statistics
+math  # Built-in with Python
+statistics  # Built-in with Python
+random  # Built-in with Python
+
+# Regular expressions
+re  # Built-in with Python
+
+# Compression
+gzip  # Built-in with Python
+zipfile  # Built-in with Python
+
+# Optional: DPDK Python bindings (if available)
+# dpdk>=21.11  # Uncomment if DPDK Python bindings are available
+
+# Optional: Advanced networking
+# pypcap>=1.2.3  # Uncomment for additional packet capture capabilities
+# python-netfilterqueue>=0.8.1  # Uncomment for netfilter integration
+
+# Optional: Machine learning enhancements
+# xgboost>=1.5.0  # Uncomment for XGBoost support
+# lightgbm>=3.3.0  # Uncomment for LightGBM support
+# tensorflow>=2.8.0  # Uncomment for deep learning models
+# torch>=1.11.0  # Uncomment for PyTorch models
+
+# Optional: Advanced monitoring
+# prometheus-client>=0.13.0  # Uncomment for Prometheus metrics
+# grafana-api>=1.0.3  # Uncomment for Grafana integration
+
+# Optional: Cloud integration
+# boto3>=1.20.0  # Uncomment for AWS integration
+# azure-storage-blob>=12.9.0  # Uncomment for Azure integration
+# google-cloud-storage>=2.1.0  # Uncomment for GCP integration
+
+# Development and debugging
+ipython>=7.30.0
+jupyter>=1.0.0
+
+# Memory profiling
+memory-profiler>=0.60.0
+line-profiler>=3.5.0
+
+# Code quality
+mypy>=0.910
+pylint>=2.12.0
+
+# Documentation
+sphinx>=4.3.0
+sphinx-rtd-theme>=1.0.0
+
+# Environment management
+python-dotenv>=0.19.0
+
+# HTTP client
+httpx>=0.23.0
+
+# Progress bars
+tqdm>=4.62.0
+
+# Command line interface
+click>=8.0.0
+argparse  # Built-in with Python
+
+# Serialization
+pickle  # Built-in with Python
+json  # Built-in with Python
+
+# Hashing and checksums
+hashlib  # Built-in with Python
+
+# UUID generation
+uuid  # Built-in with Python
+
+# Base64 encoding
+base64  # Built-in with Python
+
+# URL parsing
+urllib  # Built-in with Python
+
+# CSV handling
+csv  # Built-in with Python
+
+# XML processing
+xml  # Built-in with Python
+
+# HTML processing
+html  # Built-in with Python
+
+# Socket programming
+socket  # Built-in with Python
+
+# Multiprocessing
+multiprocessing  # Built-in with Python
+
+# Garbage collection
+gc  # Built-in with Python
+
+# Warnings
+warnings  # Built-in with Python
+
+# Traceback
+traceback  # Built-in with Python
+
+# Inspect
+inspect  # Built-in with Python
+
+# Copy
+copy  # Built-in with Python
+
+# Itertools
+itertools  # Built-in with Python
+
+# Functools
+functools  # Built-in with Python
+
+# Operator
+operator  # Built-in with Python
+
+# Contextlib
+contextlib  # Built-in with Python
+
+# Weakref
+weakref  # Built-in with Python
+
+# Tempfile
+tempfile  # Built-in with Python
+
+# Glob
+glob  # Built-in with Python
+
+# Fnmatch
+fnmatch  # Built-in with Python
+
+# Locale
+locale  # Built-in with Python
+
+# Gettext
+gettext  # Built-in with Python
+
+# Decimal
+decimal  # Built-in with Python
+
+# Fractions
+fractions  # Built-in with Python
+
+# Enum
+enum  # Built-in with Python
+
+# Secrets
+secrets  # Built-in with Python
+
+# String
+string  # Built-in with Python
+
+# Textwrap
+textwrap  # Built-in with Python
+
+# Unicodedata
+unicodedata  # Built-in with Python
+
+# Codecs
+codecs  # Built-in with Python
+
+# IO
+io  # Built-in with Python
+
+# Struct
+struct  # Built-in with Python
+
+# Array
+array  # Built-in with Python
+
+# Bisect
+bisect  # Built-in with Python
+
+# Heapq
+heapq  # Built-in with Python
+
+# Calendar
+calendar  # Built-in with Python
+
+# Sched
+sched  # Built-in with Python
+
+# Mutex
+# _thread  # Built-in with Python (low-level)
+
+# Atexit
+atexit  # Built-in with Python
+
+# Keyword
+keyword  # Built-in with Python
+
+# Token
+token  # Built-in with Python
+
+# Tokenize
+tokenize  # Built-in with Python
+
+# AST
+ast  # Built-in with Python
+
+# Dis
+dis  # Built-in with Python
+
+# Py_compile
+py_compile  # Built-in with Python
+
+# Compileall
+compileall  # Built-in with Python
+
+# Importlib
+importlib  # Built-in with Python
+
+# Pkgutil
+pkgutil  # Built-in with Python
+
+# Modulefinder
+modulefinder  # Built-in with Python
+
+# Runpy
+runpy  # Built-in with Python
+
+# Site
+site  # Built-in with Python
+
+# Sysconfig
+sysconfig  # Built-in with Python
+
+# Builtins
+builtins  # Built-in with Python
+
+# Main
+__main__  # Built-in with Python
+
+# Future
+__future__  # Built-in with Python

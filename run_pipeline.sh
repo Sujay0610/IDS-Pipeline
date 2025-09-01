@@ -56,4 +56,3 @@ tmux send-keys "source venv/bin/activate && python3 ml_integration.py" C-m
 tmux attach-session -t kafka_pipeline
 
 echo "All processes started!"
-
